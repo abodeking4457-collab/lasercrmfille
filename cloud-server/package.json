@@ -1,0 +1,12 @@
+{
+  "name": "laser-crm-cloud-server",
+  "version": "1.0.0",
+  "description": "Standalone Cloud HTTP + WebSocket Server for LASER CRM Desktop (Admin & Employee Remote Sync)",
+  "main": "index.cjs",
+  "scripts": {
+    "start": "node index.cjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
